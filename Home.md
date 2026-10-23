@@ -10,4 +10,3 @@ TXT 文本存储）、阅读主题切换、自动采集和更新测试数据、A
 
 ![公众号](https://youdoc.github.io/img/qrcode_for_gh.jpg)
 
-发布最新更新动态、最新前端模版、最新爬虫规则、文档教程等。
